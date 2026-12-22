@@ -5,6 +5,12 @@ updates:
     schedule:
       interval: monthly
     open-pull-requests-limit: 5
+    groups:
+      # Remotion requires every one of its packages to be the same version.
+      remotion:
+        patterns:
+          - remotion
+          - "@remotion/*"
   - package-ecosystem: github-actions
     directory: /
     schedule:
